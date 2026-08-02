@@ -127,7 +127,7 @@ Beyond shipping features, I care about:
 
 <p>
   <a href="https://www.linkedin.com/in/franco-pietrantuono-a43a8a345/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" /></a>
-  <a href="https://pietrantuono-franco-portfolio.vercel.app/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FF7139?logo=firefoxbrowser&logoColor=white" /></a>
+  <a href="https://pietrantuonofranco.vercel.app/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FF7139?logo=firefoxbrowser&logoColor=white" /></a>
   <a href="mailto:francopietrantuono999@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
 </p>
 
