@@ -51,8 +51,8 @@ I design and ship **Generative AI systems to production**: agents with **LangGra
 ### 📊 Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=PietrantuonoFranco&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=PietrantuonoFranco&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=PietrantuonoFranco&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PietrantuonoFranco&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
 </p>
 
 ---
