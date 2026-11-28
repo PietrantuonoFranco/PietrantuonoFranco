@@ -37,15 +37,7 @@ I design and ship **Generative AI systems to production**: agents with **LangGra
   <img src="https://skillicons.dev/icons?i=py,ts,fastapi,react,nextjs,tailwind,postgres,redis,docker,githubactions,gitlab,jenkins,cloudflare,azure,vercel&perline=15" alt="Tech stack" />
 </p>
 <p>
-  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img alt="MCP" src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
-  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-  <img alt="vLLM" src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" />
-  <img alt="Langfuse" src="https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square" />
-  <img alt="Milvus" src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white" />
-  <img alt="pgvector" src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img alt="Whisper" src="https://img.shields.io/badge/Whisper-412991?style=flat-square" />
+  <img src="./assets/ai-stack.svg" alt="LangGraph, LangChain, MCP, Ollama, vLLM, Milvus, Claude" />
 </p>
 
 ### 📊 Stats
