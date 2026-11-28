@@ -33,10 +33,10 @@ I design and ship **Generative AI systems to production**: agents with **LangGra
 
 ### 🛠️ Stack
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,fastapi,react,nextjs,tailwind,postgres,redis,docker,githubactions,gitlab,jenkins,cloudflare,azure,vercel&perline=15" alt="Tech stack" />
 </p>
-<p>
+<p align="center">
   <img src="./assets/ai-stack.svg" alt="LangGraph, LangChain, MCP, Ollama, vLLM, Milvus, Claude" />
 </p>
 
